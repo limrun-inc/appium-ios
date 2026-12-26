@@ -65,7 +65,7 @@
     "@appium/strongbox": "^3.0.0-beta.1",
     "@appium/support": "^8.0.0-beta.7",
     "asyncbox": "^7.0.0",
-    "axios": "^1.21.0",
+    "axios": "^1.23.0",
     "teen_process": "^5.0.0"
   },
   "devDependencies": {
