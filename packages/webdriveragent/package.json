@@ -76,7 +76,7 @@
     "@types/node": "^26.0.0",
     "@types/sinon": "^22.0.2",
     "appium-xcode": "^8.0.4",
-    "semver": "^7.3.7",
+    "semver": "^7.8.6",
     "sinon": "^22.0.0"
   },
   "engines": {
